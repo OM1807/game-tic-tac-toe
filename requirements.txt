@@ -1,0 +1,11 @@
+# Python dependencies for Tic-Tac-Toe game
+# Tkinter is included with Python standard library (no separate install needed)
+
+# Testing dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code quality tools
+black>=23.7.0
+flake8>=6.1.0
+mypy>=1.5.0
